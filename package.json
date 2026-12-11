@@ -1,0 +1,17 @@
+{
+  "name": "openaudienceaudit",
+  "version": "1.0.0",
+  "description": "OpenAudienceAudit: Audit your audience: age, city, gender and active hour. In simple words: it checks if the right people follow you and when they are online. Free, open-source, self-hosted Instagram growth audit + the 30-day growth plan ebook at growinsta.alltoolfree.site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "author": "Sajidur",
+  "homepage": "https://growinsta.alltoolfree.site",
+  "keywords": [
+    "instagram audience insights",
+    "audience audit",
+    "follower demographics"
+  ]
+}
